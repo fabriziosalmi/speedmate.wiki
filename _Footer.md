@@ -1,0 +1,1 @@
+SpeedMate · [README](https://github.com/fabriziosalmi/speedmate#readme) · [Documentation](https://fabriziosalmi.github.io/speedmate/) · [Report a bug](https://github.com/fabriziosalmi/speedmate/issues/new) · MIT
